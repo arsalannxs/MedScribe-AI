@@ -1,0 +1,76 @@
+{
+  "sequences": [
+    {"section": "SYMPTOMS", "text": "Patient presents with high grade fever and sore throat for three days."},
+    {"section": "SYMPTOMS", "text": "On examination pharynx is congested with mild tonsillar enlargement."},
+    {"section": "SYMPTOMS", "text": "Provisional diagnosis acute viral pharyngitis and upper respiratory tract infection."},
+    {"section": "SYMPTOMS", "text": "Patient complains of epigastric burning pain and acid reflux after meals."},
+    {"section": "SYMPTOMS", "text": "Abdomen is soft with mild epigastric tenderness and no guarding."},
+    {"section": "SYMPTOMS", "text": "Provisional diagnosis acute gastritis and gastroesophageal reflux disease."},
+    {"section": "SYMPTOMS", "text": "Known case of hypertension presenting with mild occipital headache and dizziness."},
+    {"section": "SYMPTOMS", "text": "Blood pressure is elevated at 150 over 96 mmHg with normal heart sounds."},
+    {"section": "SYMPTOMS", "text": "Provisional diagnosis uncontrolled essential hypertension."},
+    {"section": "SYMPTOMS", "text": "Patient reports dry cough sneezing and nasal congestion for five days."},
+    {"section": "SYMPTOMS", "text": "Chest auscultation is clear with bilateral normal vesicular breath sounds."},
+    {"section": "SYMPTOMS", "text": "Provisional diagnosis allergic rhinitis with acute bronchitis."},
+    {"section": "SYMPTOMS", "text": "Patient presents with unilateral throbbing headache associated with nausea and photophobia."},
+    {"section": "SYMPTOMS", "text": "Neurological examination is within normal limits with no focal deficit."},
+    {"section": "SYMPTOMS", "text": "Provisional diagnosis acute migraine without aura."},
+    {"section": "SYMPTOMS", "text": "Follow up visit for type 2 diabetes mellitus with elevated fasting blood glucose."},
+    {"section": "SYMPTOMS", "text": "Advised strict diabetic diet regular brisk walking and glycemic monitoring."},
+    {"section": "RX", "text": "Tab. Paracetamol 650mg TID after food for 5 days"},
+    {"section": "RX", "text": "Tab. Azithromycin 500mg OD before food for 3 days"},
+    {"section": "RX", "text": "Cap. Pantoprazole 40mg OD before breakfast for 14 days"},
+    {"section": "RX", "text": "Syp. Sucralfate 10ml TID 30 minutes before meals for 7 days"},
+    {"section": "RX", "text": "Tab. Telmisartan 40mg OD in the morning for 30 days"},
+    {"section": "RX", "text": "Tab. Amlodipine 5mg OD after breakfast for 30 days"},
+    {"section": "RX", "text": "Tab. Montelukast 10mg + Levocetirizine 5mg HS at bedtime for 10 days"},
+    {"section": "RX", "text": "Syp. Ambroxol 10ml TID after food for 5 days"},
+    {"section": "RX", "text": "Tab. Naproxen 500mg SOS for acute headache after food"},
+    {"section": "RX", "text": "Tab. Domperidone 10mg BID 15 minutes before meals for 5 days"},
+    {"section": "RX", "text": "Tab. Metformin 500mg BID immediately after meals for 30 days"},
+    {"section": "RX", "text": "Cap. Vitamin D3 60000 IU once weekly after milk for 8 weeks"}
+  ],
+  "rx_protocols": [
+    {
+      "keywords": ["fever", "throat", "pharyngitis", "respiratory"],
+      "medicines": [
+        {"drug": "Tab. Paracetamol 650mg", "dosage": "1-1-1 (TID)", "timing": "After Food", "duration": "5 Days"},
+        {"drug": "Tab. Azithromycin 500mg", "dosage": "1-0-0 (OD)", "timing": "Before Food", "duration": "3 Days"}
+      ]
+    },
+    {
+      "keywords": ["epigastric", "reflux", "gastritis", "acid", "burning"],
+      "medicines": [
+        {"drug": "Cap. Pantoprazole 40mg", "dosage": "1-0-0 (OD)", "timing": "Empty Stomach", "duration": "14 Days"},
+        {"drug": "Syp. Sucralfate 10ml", "dosage": "1-1-1 (TID)", "timing": "Before Meals", "duration": "7 Days"}
+      ]
+    },
+    {
+      "keywords": ["hypertension", "blood pressure", "150", "dizziness"],
+      "medicines": [
+        {"drug": "Tab. Telmisartan 40mg", "dosage": "1-0-0 (OD)", "timing": "Morning", "duration": "30 Days"},
+        {"drug": "Tab. Amlodipine 5mg", "dosage": "1-0-0 (OD)", "timing": "After Breakfast", "duration": "30 Days"}
+      ]
+    },
+    {
+      "keywords": ["cough", "sneezing", "nasal", "rhinitis", "bronchitis"],
+      "medicines": [
+        {"drug": "Tab. Montelukast 10mg + Levocetirizine 5mg", "dosage": "0-0-1 (HS)", "timing": "At Bedtime", "duration": "10 Days"},
+        {"drug": "Syp. Ambroxol 10ml", "dosage": "1-1-1 (TID)", "timing": "After Food", "duration": "5 Days"}
+      ]
+    },
+    {
+      "keywords": ["migraine", "headache", "photophobia", "nausea"],
+      "medicines": [
+        {"drug": "Tab. Naproxen 500mg", "dosage": "SOS", "timing": "After Food", "duration": "As Needed"},
+        {"drug": "Tab. Domperidone 10mg", "dosage": "1-0-1 (BID)", "timing": "Before Meals", "duration": "5 Days"}
+      ]
+    },
+    {
+      "keywords": ["diabetes", "glucose", "glycemic"],
+      "medicines": [
+        {"drug": "Tab. Metformin 500mg", "dosage": "1-0-1 (BID)", "timing": "After Meals", "duration": "30 Days"}
+      ]
+    }
+  ]
+}
